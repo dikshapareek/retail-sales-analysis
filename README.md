@@ -31,23 +31,23 @@ then retention stays flat at 22 to 27%.
 ![Power BI customers](images/powerbi_customer.png)
 ## Data cleaning
 541,909 rows were reduced to 531,235:
+
 | Step | Rows removed | Rows left |
 |---|---|---|
 | Raw data | | 541,909 |
 | Exact duplicates | 5,268 | 536,641 |
+| Postage, fee and manual rows | 2,910 | 533,731 |
+| Zero-price rows | 2,495 | 531,236 |
+| One pricing error (invoice 556444, 38,970 pounds) | 1 | 531,235 |
+
 ![SQL row counts](images/sql_row_counts.png)
 ## What I did in each tool
 | Tool | What I did | Files |
 |---|---|---|
-| Excel | Cleaning, pivot tables, formulas, dashboard with slicers, business
-insights | [excel/](excel/excel_business_insights.pdf) |
-| SQL (SQLite) | Cleaning with CTEs, window functions, joins; KPIs; cohort
-retention | [sql/retail_analysis.sql](sql/retail_analysis.sql) |
-| Power BI | Data model with calendar and product tables, 19 DAX measures,
-two-page dashboard | [powerbi/](powerbi/powerbi_dashboard.pdf) |
-| Python (pandas) | Cleaning, KPIs, charts, cohort retention heatmap, RFM
-segmentation | [python/retail_sales_analysis.ipynb]
-(python/retail_sales_analysis.ipynb) |
+| Excel | Cleaning, pivot tables, formulas, dashboard with slicers, business insights | [excel/](excel/) |
+| SQL (SQLite) | Cleaning with CTEs, window functions, joins; KPIs; cohort retention | [sql/retail_analysis.sql](sql/retail_analysis.sql) |
+| Power BI | Data model with calendar and product tables, 19 DAX measures, two-page dashboard | [powerbi/](powerbi/) |
+| Python (pandas) | Cleaning, KPIs, charts, cohort retention heatmap, RFM segmentation | [python/retail_sales_analysis.ipynb](python/retail_sales_analysis.ipynb) |
 ### Python charts
 ![Monthly revenue](images/python_monthly_revenue.png)
 ![Retention heatmap](images/python_retention_heatmap.png)
@@ -58,7 +58,7 @@ segmentation | [python/retail_sales_analysis.ipynb]
 about 84.5% of revenue.
 - Customer segments in the RFM analysis use my own cut-offs; different cutoffs would give different numbers.
 ## Full files
-- [Excel workbook (Google Drive)]([https://docs.google.com/spreadsheets/d/1KmTAup9bqzpXoWUS5pKhJo9fw_BcYA-5/edit?usp=sharing&ouid=114050067734676567404&rtpof=true&sd=true])
+- [Excel workbook (Google Drive)](https://docs.google.com/spreadsheets/d/1KmTAup9bqzpXoWUS5pKhJo9fw_BcYA-5/edit?usp=sharing&ouid=114050067734676567404&rtpof=true&sd=true)
 ## How to reproduce
 1. Download the Online Retail dataset (UCI Machine Learning Repository) and
 save it as CSV.
@@ -69,7 +69,7 @@ the CSV, and run all cells.
 ## Data source
 Online Retail dataset, UCI Machine Learning Repository.
 ## About me
-Diksha Pareek, B.E. Computer Engineering (2026). [https://www.linkedin.com/in/dikshapareek/]
+Diksha Pareek, B.E. Computer Engineering (2026). [LinkedIn](https://www.linkedin.com/in/dikshapareek/)
 | Postage, fee and manual rows | 2,910 | 533,731 |
 | Zero-price rows | 2,495 | 531,236 |
 | One pricing error (invoice 556444, 38,970 pounds) | 1 | 531,235 |
